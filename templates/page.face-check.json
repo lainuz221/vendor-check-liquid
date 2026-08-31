@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Is that photographer's portfolio theirs?",
+        "widget": "ai"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
